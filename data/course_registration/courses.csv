@@ -1,0 +1,16 @@
+id,code,title,description,instructor_id,credits,created_at
+1,CS-150,Introduction to Programming,Python basics and problem solving.,1,4,2025-08-20T10:00:00.000Z
+2,CS-310,Data Structures,"Lists, trees, graphs, and asymptotic analysis.",3,3,2025-08-20T10:05:00.000Z
+3,MATH-220,Linear Algebra,Vector spaces and matrices.,2,3,2025-08-20T10:10:00.000Z
+4,STAT-201,Statistics I,Descriptive and inferential statistics.,4,3,2025-08-21T09:00:00.000Z
+5,CS-450,Database Systems,"Relational model, SQL, and transactions.",1,3,2025-08-21T09:05:00.000Z
+6,CS-220,Algorithms and Complexity,"Greedy algorithms, dynamic programming, and NP basics.",5,3,2025-08-22T10:00:00.000Z
+7,CS-355,Operating Systems,"Processes, memory, and file systems.",6,3,2025-08-22T10:05:00.000Z
+8,MATH-310,Multivariable Calculus,Partial derivatives and multiple integrals.,7,4,2025-08-22T10:10:00.000Z
+9,ENG-201,Technical Writing,Proposals and documentation for STEM fields.,8,3,2025-08-23T09:00:00.000Z
+10,PHY-210,Electricity and Magnetism,Maxwell equations and circuits.,6,4,2025-08-23T09:05:00.000Z
+11,CS-480,Senior Capstone,Team software project with milestones.,5,3,2025-08-23T09:10:00.000Z
+12,BIO-150,Cell Biology,Structure and function of the cell.,8,4,2025-08-24T11:00:00.000Z
+13,CHEM-200,Organic Chemistry I,Nomenclature and reaction mechanisms.,9,4,2025-08-24T11:05:00.000Z
+14,HIST-110,World History to 1500,Global societies and primary sources.,10,3,2025-08-24T11:10:00.000Z
+15,ART-105,Drawing Fundamentals,Perspective and figure studies.,11,3,2025-08-24T11:15:00.000Z

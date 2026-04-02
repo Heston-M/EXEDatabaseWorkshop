@@ -1,0 +1,13 @@
+id,name,email,department,created_at
+1,Dr. Alice Chen,achen@workshop.edu,Computer Science,2025-08-15T14:00:00.000Z
+2,Prof. Jordan Lee,jlee@workshop.edu,Mathematics,2025-08-15T14:00:00.000Z
+3,Dr. Sam Rivera,srivera@workshop.edu,Computer Science,2025-08-16T09:30:00.000Z
+4,Prof. Morgan Patel,mpatel@workshop.edu,Statistics,2025-08-16T10:00:00.000Z
+5,Dr. Priya Nair,pnair@workshop.edu,Electrical Engineering,2025-08-17T11:00:00.000Z
+6,Prof. Leo Santos,lsantos@workshop.edu,Physics,2025-08-17T11:15:00.000Z
+7,Dr. Fatima Al-Hassan,falhassan@workshop.edu,English,2025-08-18T08:45:00.000Z
+8,Prof. Elena Vogel,evogel@workshop.edu,Biology,2025-08-18T09:00:00.000Z
+9,Dr. Omar Haddad,ohaddad@workshop.edu,Chemistry,2025-08-19T13:20:00.000Z
+10,Prof. Nina Kowalski,nkowalski@workshop.edu,History,2025-08-19T13:35:00.000Z
+11,Dr. Theo Yamamoto,tyamamoto@workshop.edu,Art,2025-08-20T10:10:00.000Z
+12,Prof. Grace Oduya,goduya@workshop.edu,Philosophy,2025-08-20T10:25:00.000Z

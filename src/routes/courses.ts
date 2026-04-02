@@ -10,25 +10,8 @@ export async function registerCourseRoutes(app: FastifyInstance): Promise<void> 
   app.get("/courses", async (request, reply) => {
     const q = request.query as { instructor_id?: string };
     const supabase = getSupabase();
-    let qb = supabase
-      .from("courses")
-      .select(
-        `
-        *,
-        instructors ( id, name, email, department )
-      `,
-      )
-      .order("code", { ascending: true });
 
-    if (q.instructor_id !== undefined && q.instructor_id !== "") {
-      const instructorId = parseIdParam(q.instructor_id);
-      if (instructorId === null) {
-        return reply.status(400).send({ error: "Invalid instructor_id" });
-      }
-      qb = qb.eq("instructor_id", instructorId);
-    }
-
-    const { data, error } = await qb;
+    /* Supabase query needed here */
 
     if (error) {
       request.log.error(error, "list courses failed");
@@ -44,17 +27,8 @@ export async function registerCourseRoutes(app: FastifyInstance): Promise<void> 
     if (id === null) return reply.status(400).send({ error: "Invalid course id" });
 
     const supabase = getSupabase();
-    const { data, error } = await supabase
-      .from("courses")
-      .select(
-        `
-        *,
-        instructors ( id, name, email, department ),
-        course_sections ( id, term, section_code, schedule, capacity, created_at )
-      `,
-      )
-      .eq("id", id)
-      .single();
+
+    /* Supabase query needed here */
 
     if (error) {
       if (isNoRows(error)) return reply.status(404).send({ error: "Course not found" });

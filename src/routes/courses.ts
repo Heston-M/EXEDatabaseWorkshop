@@ -11,7 +11,18 @@ export async function registerCourseRoutes(app: FastifyInstance): Promise<void> 
     const q = request.query as { instructor_id?: string };
     const supabase = getSupabase();
 
-    /* Supabase query needed here */
+    let qb = supabase
+      .from("courses")
+      .select("*")
+      .order("code", { ascending: true });
+
+    if (q.instructor_id) {
+      const instructorId = parseIdParam(q.instructor_id);
+      if (instructorId === null) return reply.status(400).send({ error: "Invalid instructor_id" });
+      qb = qb.eq("instructor_id", instructorId);
+    }
+
+    const { data, error } = await qb;
 
     if (error) {
       request.log.error(error, "list courses failed");
@@ -28,7 +39,11 @@ export async function registerCourseRoutes(app: FastifyInstance): Promise<void> 
 
     const supabase = getSupabase();
 
-    /* Supabase query needed here */
+    const { data, error } = await supabase
+      .from("courses")
+      .select("*")
+      .eq("id", id)
+      .single();
 
     if (error) {
       if (isNoRows(error)) return reply.status(404).send({ error: "Course not found" });
